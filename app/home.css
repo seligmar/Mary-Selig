@@ -27,6 +27,10 @@ body {
 	background-color: #f6f9fc;
 }
 
+.internal-dark {
+	background-color: #0b2809;
+}
+
 /* .home {
   background-color: #f31083;
   margin: 0em;
