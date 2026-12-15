@@ -37,12 +37,20 @@ body {
   margin: 0em;
 } */
 
-a {
+a.light {
+	color: black;
+}
+
+a.dark {
 	color: white;
 }
 
-.home-page-links {
+.home-page-links.light {
 	color: black;
+}
+
+.home-page-links.dark {
+	color: white;
 }
 
 .side-a {
