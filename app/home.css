@@ -34,10 +34,11 @@ header {
 /* position: absolute; */
 /* top: 20%;
 	left: 75%;
-	transform: translate(-50%, -50%); 
+	transform: translate(-50%, -50%);
 } */
 
 .hero-text {
+	display: flex;
 	padding-bottom: 2%;
 }
 
@@ -47,11 +48,6 @@ header {
 
 .hero-text-dark {
 	color: wheat;
-}
-
-.header {
-	color: white;
-	text-align: center;
 }
 
 .internal-home {
@@ -168,7 +164,7 @@ a.dark {
 	animation-name: zoom;
 	animation-duration: 0.6s;
 } */
-/* 
+/*
 @-webkit-keyframes zoom {
 	from {
 		-webkit-transform: scale(0);
@@ -177,7 +173,7 @@ a.dark {
 		-webkit-transform: scale(1);
 	}
 } */
-/* 
+/*
 @keyframes zoom {
 	from {
 		transform: scale(0);
@@ -232,7 +228,7 @@ a.dark {
 /* .navbar {
 	color: #f31083;
 	overflow: hidden;
-position: fixed; 
+position: fixed;
 	bottom: 0;
 	width: 100%;
 	text-align: center;
@@ -254,7 +250,7 @@ position: fixed;
 	color: black;
 	background-color: inherit;
 	font-family: inherit; /* Important for vertical align on mobile phones */
-/* margin: 0;  Important for vertical align on mobile phones 
+/* margin: 0;  Important for vertical align on mobile phones
 } */
 
 /* .dropdown-content {
